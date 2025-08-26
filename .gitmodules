@@ -1,0 +1,6 @@
+[submodule "AI-Scrum"]
+	path = AI-Scrum
+	url = git@github.com:ericxtchen/AI-Scrum.git
+[submodule "nlp-service"]
+	path = nlp-service
+	url = git@github.com:ericxtchen/nlp-service.git
